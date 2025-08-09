@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Form</title>
+    <style>
+        table{
+            margin:auto;
+            width:350px;
+            height: 150px;
+            font-size: 20px;
+            background-color: aqua;
+        }
+        label{
+            color: blueviolet;
+        }
+        input{
+            border-radius: 7px;
+            height: 20px;
+            padding: 5px;
+
+        }
+        button{
+            margin-left: 20px;
+            width: 70px;
+            height: 30px;
+            border-radius: 8px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <form action="success.html">
+        <fieldset>
+            <legend>Login Page</legend>
+        <!-- <h1>Login</h1> -->
+        <table border="1">
+            <tr>
+     <td>   <label for="username">UserName:</label></td>
+      <td> <input type="text" name="username" value="" autocomplete="on" required placeholder="name"/></td><br><br>
+        </tr>
+          <tr>
+     <td>   <label for="password">Password:</label></td>
+      <td> <input type="password" name="pwd" value="" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" /></td><br><br>
+        </tr>
+        <tr>
+            <td><label>Gender</label></td>
+            <td> <input type="radio">Male
+            <input type="radio">Female</td>
+           
+        </tr>
+        <tr>
+            <td><label>Qualification</label></td>
+            <td><input type="checkbox">B.E.,
+                <input type="checkbox">B.Sc.,<input type="checkbox">B.Tech.,
+            </td>
+        </tr>
+      <tr>
+        <td><label>city</label></td>
+        <td>
+            <select>
+                <option>Choose city</option>
+                <option>Coimbatore</option>
+                <option>Salem</option>
+                <option>Erode</option>
+            </select>
+        </td>
+      </tr>
+      <tr><td><label>Address</label></td>
+        <td><textarea rows="5"></textarea></td>
+    
+    </tr>
+        <tr><td colspan="2">
+      
+         <button>Submit</button>
+        <button>Reset</button>
+    </td>
+    </tr>
+        </table>
+        </fieldset>
+      </form>
+</body>
+</html>

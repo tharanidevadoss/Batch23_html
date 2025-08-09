@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0" />
+    <title>portfolio</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        color: rgb(239, 246, 178);
+      }
+      header {
+        background-color: rgb(255, 183, 0);
+        padding: 20px;
+        display: flex; /*Portfolio and nav tag in same tag looks one by one.. so use display flex    one.*/
+        justify-content: space-between; /*Gap between two*/
+      }
+      nav a {
+        text-decoration: none; /*removes underline in link*/
+        font-size: 25px;
+        color: aliceblue;
+        font-weight: 500;
+        margin-left: 25px; /*space between two link*/
+      }
+      .port {
+        text-decoration: none; /*removes underline in link*/
+        font-size: 25px;
+        color: aliceblue;
+        font-weight: 500;
+        margin-left: 25px; /*space between two link*/
+      }
+      section {
+        background-image: url("https://wiztoonz.com/wp-content/uploads/2022/04/Blog-Post-Portfolio-1170x658.jpg");
+        background-size: cover; /*covers full screen*/
+        height: 100vh; /*vh->image fixes with screen height */
+        background-repeat: no-repeat; /*again and again image wont repeat*/
+        display: flex;
+        align-items: center;
+      }
+      div h3{
+        font-size: 50px;
+        font-weight: 700;
+        margin-left: 30px;
+        margin-bottom: 5px;
+      }
+      div p{
+        font-size: 20px;
+        font-weight: 500;
+        margin-left: 30px;
+        margin-top: 5px;
+
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="port" href="">Portfolio</a>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">about</a>
+        <a href="reg.html">Contact</a>
+        <a href="#">Project</a>
+      </nav>
+    </header>
+    <section>
+      <div>
+        <h3>I am Tharani</h3>
+        <p>I am Developer</p>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    table {
+        /* space equally between the left and right margins */
+        margin:auto;
+        width:400px;
+        height: 200px;
+        font-size: 20px;
+        background-color: aqua;
+    }
+    button{
+        margin-left: 60px;
+        width:90px;
+        height:50px;
+    /* Around space. */
+        padding:20px;
+        border-radius: 10px;
+    }
+    input{
+        border-radius: 5px;
+        height: 30px;
+    }
+  </style>
+ 
+  <body>
+    <!-- <form method="post" action="sample.html">
+        <fieldset>
+            <legend>Form filling</legend>
+      <label for="name">Name:</label>
+      <input type="text"required /><br><br>
+      <label for="age">Age:</label>
+      <input type="url" /><br><br>
+      <label for="pwd">Password:</label>
+      <input type="password"  pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" /><br><br>
+      <label for="gen">Gender:</label>
+      <input type="radio" />Male
+       <input type="radio" />Female<br><br>
+      <label for="Degree">Degree</label>
+      <input type="checkbox" />BE 
+      <input type="checkbox" />B.Sc <br><br>
+       <label for="subjects">Subjects:</label>
+       <select>
+        <option>Choose</option>
+        <option>MAths</option>
+        <option>Science</option>
+       </select><br><br>
+         <label for="address">Address:</label>
+         <textarea rows="5"></textarea><bR><br>
+        
+         <input type="submit">
+         <input type="reset">
+         <button>Login</button>
+          </fieldset>
+    </form> -->
+    <form action="success.html">
+        <table border="1">
+            <tr>
+                <td>
+          <label for="name">Name:</label></td>
+    <td>  <input type="text" name="username" value="" /></td>
+      </tr>
+      <tr>
+        <td>
+      <label for="pwd">password:</label></td>
+     <td> <input type="password" name="password" value="" /></td>
+      </tr>
+      <tr><td colspan="2"><button>Login</button></td></tr>
+        
+        </table>
+    </form>
+  </body>
+</html>
