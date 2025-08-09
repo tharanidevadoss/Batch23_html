@@ -1,0 +1,64 @@
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+}
+form{
+    border: 3px solid rgb(218, 214, 214);
+    border-radius: 15px;
+    box-shadow: 3px 3px 13px grey;
+    width: 30%;
+    margin: auto;
+    padding: 20px;
+    height: 50vh;
+}
+input[type="text"],
+input[type="password"]{
+    width: 100%;
+    padding: 10px 15px ;
+    margin:10px 0 ;
+     box-shadow: 3px 3px 6px rgb(153, 154, 161);
+    box-sizing: border-box;
+}
+.container,.footer{
+    width: 100%;
+    /* padding: 15px; */
+
+}
+.btn{
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px 0;
+    width:100%;
+    cursor: pointer; /*cursor pointer*/
+
+}
+.cbtn{
+    background-color: rgb(216, 113, 10);
+    color: white;
+    width: auto;
+
+}
+.spn{
+    float: right;
+}
+@media (max-width:600px) {
+    .spn{
+float: none;
+display: block;
+    }
+    .cbtn{
+        width: 100%;
+    }
+}
+.btn:hover{
+    opacity: 0.8;
+}
+    .img1{
+    width: 10%;
+    /* height: 100px; */
+    }
+    .img1container{
+        text-align: center;
+        margin: 24px 12px;
+    }

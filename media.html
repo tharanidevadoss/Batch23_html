@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media</title>
+    <style>
+        .one{
+            background-color: rgb(240,53,103);
+            font-size: 40px;
+        }
+         .two{
+            background-color: rgb(86, 168, 23);
+             font-size: 40px;
+        }
+         .three{
+            background-color: rgb(107, 48, 234);
+             font-size: 40px;
+        }
+        @media(min-width:400px) and (max-width:800px)
+        {
+            div p{
+                float: left;
+                width: 30%;
+                color: blueviolet;
+                /* padding: 25px; */
+                border: 10px solid red;
+            }
+        }
+        @media Print{
+            body{
+                font-size: 50px;
+                color: green;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>WELCOME</h1>
+    <div>
+        <p class="one">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reiciendis rem ea neque corporis quos corrupti nisi ipsam dolorem in modi temporibus optio sequi ipsum, vero laborum alias deleniti harum quis?</p>
+       <p class="two">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reiciendis rem ea neque corporis quos corrupti nisi ipsam dolorem in modi temporibus optio sequi ipsum, vero laborum alias deleniti harum quis?</p>
+            <p class="three">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reiciendis rem ea neque corporis quos corrupti nisi ipsam dolorem in modi temporibus optio sequi ipsum, vero laborum alias deleniti harum quis?</p>
+    </div>
+</body>
+</html>

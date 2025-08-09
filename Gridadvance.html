@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .outerbox{
+            display: grid;
+            grid-template-columns: repeat(5,1fr);/* splits in same size use repeat*/
+            /* gap: 10px; */
+            /* margin: 20px; */
+            background-color: rgb(147, 233, 17);
+            /* grid-template-rows: 100px 200px 300px; */
+            width: 500px;
+               border: 3px solid black;
+           
+
+        }
+        .box{
+            background-color: coral;
+            color: white;
+            font-size: 20px;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* margin: 20px; */
+         
+            
+        }
+        .box1{
+            background-color: black;
+        }
+        .box2{
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="outerbox">
+        <div class="box box1">&#9812</div>
+        <div class="box box2">2</div>
+         <div class="box box1">3</div>
+          <div class="box box2">4</div>
+           <div class="box box1">5</div>
+            <div class="box box2">6</div>
+             <div class="box box1">7</div>
+              <div class="box box2">8</div>
+               <div class="box box1">9</div>
+                <div class="box box2">10</div>
+            <div class="box box1">11</div>
+             <div class="box box2">12</div>
+              <div class="box box1">13</div>
+               <div class="box box2">14</div>
+                <div class="box box1">15</div>
+
+    </div>
+</body>
+</html>

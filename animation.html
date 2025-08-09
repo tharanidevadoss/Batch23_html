@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        body{
+            background-color: blueviolet;
+            height: 100vh;
+            display: flex;
+
+        }
+        .spinner{
+            background-color: transparent;
+            width: 10em;/*1em=14px*/
+            height: 10em;
+            border-radius: 50%;
+            margin:auto;
+            border-top: 1em solid red;
+            border-right: 1em solid transparent;
+            animation: spin1 1s infinite;
+
+        }
+        .circle{
+            width: 1em;
+            height: 1em;    
+            background-color: black;
+            border-radius: 50%;
+            margin-left: 8.5em;
+            margin-top: 0.5em;
+        }
+        @keyframes spin1{
+           100%{
+            transform: rotate(360deg);
+           }
+        }
+        /* .div1 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  animation-name: example;
+  animation-duration: 4s;
+  animation-delay: 2s;
+}
+
+@keyframes example {
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:200px; top:0px;}
+  50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:200px;}
+  100% {background-color:red; left:0px; top:0px;}
+} */
+    </style>
+</head>
+<body>
+    <div class="spinner">
+        <div class="circle">
+
+        </div>
+    </div>
+
+    <!-- <div class="div1">
+
+    </div> -->
+</body>
+</html>
